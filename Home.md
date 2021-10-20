@@ -1,5 +1,1 @@
-# Tutorials
-
-## Grid Parser
-
-[[Crossword Parser tutorial|Crossword Parser tutorial]]
+[[Crossword tool|Crossword tool tutorial]]
