@@ -12,6 +12,8 @@
 
 1. Click "Parse crossword".
 
+    ![](https://github.com/kevinychen/snap2/blob/master/docs/parse_crossword.gif)
+
 1. Verify the extracted crossword and clues look correct. If so, click "Export to Sheets". Otherwise, see "Troubleshooting" below.
 
 1. Share your Google Sheet with `sheets-creator@snap-187301.iam.gserviceaccount.com`. (If you do not wish to share your Google Sheet with util.in, you can use "Copy to clipboard" as an alternative with slightly less functionality - see "Tips" below for details.)
