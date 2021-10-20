@@ -1,1 +1,1 @@
-[[Crossword tool|Crossword tool tutorial]]
+Welcome to the util.in wiki! See the sections in the sidebar on the right.
