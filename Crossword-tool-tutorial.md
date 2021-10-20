@@ -1,4 +1,4 @@
-# Crossword Parser tutorial
+# Crossword tool tutorial
 
 1. Open https://util.in/parser.
 
